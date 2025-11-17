@@ -1,5 +1,4 @@
 # Futaba Headset Lighting System  
-**Rinzler_builds**
 
 ## Project Description  
 Developed a custom lighting system for Futaba’s headset from *Persona 5 Royal*.  
